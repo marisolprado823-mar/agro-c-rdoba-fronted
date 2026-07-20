@@ -1,0 +1,9 @@
+/* Importamos toda la librería de estilos de Tailwind v4 en una sola línea */
+@import "tailwindcss";
+
+/* Estilos base para la fuente de la aplicación */
+#root {
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
